@@ -1,1 +1,1 @@
-Welcome to the Barmate wiki!
+Next releases announced in the development roadmap: [https://github.com/Saluki/Barmate/wiki/Roadmap](https://github.com/Saluki/Barmate/wiki/Roadmap).
