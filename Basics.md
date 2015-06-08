@@ -1,5 +1,3 @@
-# The basics
-
 ## Components
 
 ## Cash snapshots
